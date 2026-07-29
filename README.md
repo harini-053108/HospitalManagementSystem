@@ -1,6 +1,6 @@
 ﻿# 🏥 Hospital Management System
 
-A console-based **Hospital Management System** built in **Java** using **JDBC** and **MySQL**, developed for **Task 3 (Final Project)** of the **DevRise Internship Program — Batch 1 (2026), Java Development track (4-Week Interns)**.
+A console-based **Hospital Management System** built in **Java** using **JDBC** and **MySQL**, developed for **Task 3 (Final Project)** of the **DevRise Internship Program — Batch 1 (2026), Java Development track**.
 
 The application allows hospital staff to manage patients, doctors, and appointments through a validated, menu-driven command-line interface.
 
